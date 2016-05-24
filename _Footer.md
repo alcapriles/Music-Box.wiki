@@ -1,7 +1,7 @@
 The PyAudio library was used to record computer microphone input.
 
-The following chromagrama code was used: https://github.com/ederwander/Chromagram/blob/master/Chromagram.py, by Eder Wander.
+The Librosa library was used to compute a chromagram.
 
-Code from the LilyPond project was used in order to plot the sheet music.
+The LilyPond project was used in order to plot the sheet music.
 
-Qt Designer was used to make the graphic user interface.
+The Tkinter framework was used to write the GUI.
