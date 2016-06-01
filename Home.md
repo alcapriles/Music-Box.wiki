@@ -1,9 +1,11 @@
-Welcome to the MusicBox wiki!
+                                      **Welcome to the MusicBox wiki!**
 
 This application receives a musical input from your computer microphone and generates its musical score as the output. All is very easy to do trough a GUI, with the whole program written in pure Python. 
 
 
-Manual Do Usuário MusicBox MK1
+
+
+                                      **Manual Do Usuário MusicBox MK1**
 
 Primeiro passo - com o intuito de obter uma partitura, o usuário pode optar entre escolher um arquivo prè-existente de seu computador(clicando no botão 'escolher arquivo') ou realizar a gravação do aúdio(clicando no botão 'gravar').
 
